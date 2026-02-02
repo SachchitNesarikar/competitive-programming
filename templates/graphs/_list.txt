@@ -1,0 +1,109 @@
+* Graph representations (adj list, adj matrix, edge list)
+* Degree, indegree, outdegree
+* Connected components (undirected)
+* DFS
+* BFS
+* DFS/BFS tree, parent, depth, subtree size
+* Cycle detection (undirected)
+* Cycle detection (directed)
+* Topological sort (Kahn, DFS-based)
+* Shortest path in unweighted graph
+* Shortest path in grid (0/1 BFS basics)
+* Bipartite graph check
+* Bipartite matching (basic idea)
+* Flood fill
+* Multi-source BFS
+* Tree basics (rooting, parent, children)
+* Tree diameter (2 BFS / DFS)
+* Lowest Common Ancestor (binary lifting)
+* Distance queries on trees
+* Euler tour (entry/exit times)
+* Subtree queries
+* Binary lifting on trees
+* Dijkstra
+* 0–1 BFS
+* Dial’s algorithm
+* Bellman–Ford
+* SPFA (know why it’s bad)
+* Floyd–Warshall
+* Negative cycle detection
+* Minimum Spanning Tree (Kruskal)
+* Minimum Spanning Tree (Prim)
+* DSU (Union-Find)
+* DSU with path compression + union by rank
+* Offline connectivity queries
+* Bridges in graph
+* Articulation points
+* Bridge tree
+* Biconnected components (vertex)
+* Edge-biconnected components
+* Strongly Connected Components (Kosaraju)
+* Strongly Connected Components (Tarjan)
+* Condensation DAG
+* DAG DP
+* Longest path in DAG
+* Counting paths in DAG
+* Tree DP
+* Rerooting DP
+* Centroid of tree
+* Centroid decomposition
+* Heavy-Light Decomposition
+* Segment tree on trees
+* Binary lifting with weighted edges
+* K-th ancestor queries
+* Virtual tree
+* Offline LCA (Tarjan)
+* Euler tour + RMQ LCA
+* Max flow (Ford–Fulkerson)
+* Max flow (Edmonds–Karp)
+* Max flow (Dinic)
+* Flow with scaling
+* Min cut
+* Max-flow min-cut theorem
+* Bipartite matching via flow
+* Hopcroft–Karp
+* Minimum vertex cover in bipartite graph
+* Maximum independent set in bipartite graph
+* Minimum cost max flow
+* Potentials (Johnson trick)
+* Assignment problem
+* Hungarian algorithm
+* Flow with lower bounds
+* Circulation with demands
+* Gomory–Hu tree
+* Directed MST (Edmonds’ algorithm)
+* Shortest path with state (layered graph)
+* Bitmask BFS/DP on graphs
+* Meet-in-the-middle on graphs
+* Graph compression
+* Offline dynamic connectivity
+* DSU on tree
+* Small-to-large merging
+* Tree isomorphism
+* AHU algorithm
+* Functional graphs
+* Cycle + tree decomposition
+* K shortest paths
+* Yen’s algorithm
+* Suurballe’s algorithm
+* A* search
+* Johnson’s algorithm (all-pairs sparse)
+* Planar graphs basics
+* Eulerian path/circuit
+* Chinese postman problem
+* Hamiltonian path (DP on subsets)
+* Treewidth basics
+* Graph coloring (greedy)
+* Bipartite coloring
+* Maximum clique (Bron–Kerbosch)
+* Independent set (meet-in-the-middle)
+* SAT reduction intuition
+* Network reliability ideas
+* Randomized graph algorithms
+* Cut sparsifiers
+* Flow on trees
+* Persistent graph queries
+* Dynamic trees (Link-Cut Tree)
+* Euler tour tree
+* Dynamic MST
+* Fully dynamic connectivity
